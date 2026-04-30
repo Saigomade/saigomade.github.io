@@ -1,0 +1,32 @@
+﻿{
+	"version": 1777580740,
+	"fileList": [
+		"data.js",
+		"c2runtime.js",
+		"jquery-3.4.1.min.js",
+		"offlineClient.js",
+		"images/player-sheet0.png",
+		"images/player-sheet1.png",
+		"images/player-sheet2.png",
+		"images/player-sheet3.png",
+		"images/spritebound-sheet0.png",
+		"images/background-sheet0.png",
+		"images/boundary-sheet0.png",
+		"images/pipabawah-sheet0.png",
+		"images/pipaatas-sheet0.png",
+		"images/triggerscore-sheet0.png",
+		"images/die-sheet0.png",
+		"media/ding.m4a",
+		"media/fahhhhhhhhhhhhhh.m4a",
+		"media/tamatlah.m4a",
+		"media/ding-sound-effect_2.ogg",
+		"media/fahhhhhhhhhhhhhh.ogg",
+		"media/tamatlah-sudah.ogg",
+		"icon-16.png",
+		"icon-32.png",
+		"icon-114.png",
+		"icon-128.png",
+		"icon-256.png",
+		"loading-logo.png"
+	]
+}
